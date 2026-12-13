@@ -200,7 +200,7 @@ class InlineKeyboardPagination implements InlineKeyboardPaginator
      * @inheritdoc
      * @throws InlineKeyboardPaginationException
      */
-    public function getPagination(int $selectedPage = null): array
+    public function getPagination(?int $selectedPage = null): array
     {
         if ($selectedPage !== null) {
             $this->setSelectedPage($selectedPage);
